@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evently - Manage Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class="menu-toggle" id="menuToggle">☰ Menu</button>
+
+    <nav class="sidebar" id="sidebar">
+        <div class="logo">📅 Evently</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="events.html" class="active">Manage Events</a></li>
+            <li><a href="calendar.html">Schedule</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h1>Active Event Records</h1>
+        <p class="subtitle">Modify or keep track of scheduled items.</p>
+
+        <div class="dashboard-grid">
+            <div class="event-card">
+                <h3>Alumni Networking Night</h3>
+                <div class="event-meta"><span>📅 Aug 19, 2026</span></div>
+                <button class="btn-primary" style="padding: 6px 12px; font-size: 14px;">Edit Details</button>
+            </div>
+            <div class="event-card">
+                <h3>Matriculation Art Exhibition</h3>
+                <div class="event-meta"><span>📅 Sept 05, 2026</span></div>
+                <button class="btn-primary" style="padding: 6px 12px; font-size: 14px;">Edit Details</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
